@@ -1,0 +1,30 @@
+{
+  "persona": {
+    "rfc": "ABCD800101XYZ",
+    "nombre": "JUAN",
+    "segundoNombre": "CARLOS",
+    "apellidoPaterno": "PEREZ",
+    "apellidoMaterno": "LOPEZ",
+    "apellidoAdicional": null,
+    "fechaDeNacimiento": "01011980",
+    "nacionalidad": "MX",
+    "tipoCliente": 2,
+    "domicilio": {
+      "direccion": "CALLE FALSA 123",
+      "segundaDireccion": null,
+      "codigoPostal": "01234",
+      "coloniaOPoblacion": "CENTRO",
+      "ciudad": "CIUDAD DE MEXICO",
+      "estado": "CDMX",
+      "paisDeOrigenDelDomicilio": "MX",
+      "alcaldiaOMunicipio": "CUAUHTEMOC"
+    }
+  },
+  "firmaDeAutorizacionDelCliente": "S",
+  "ambiguedad": "R",
+  "referenciaCrediticia": null,
+  "claveDeConsolidacion": null,
+  "indicadorScore": "S",
+  "codigoScore": "011",
+  "indicadorVariablesCalifica": "N"
+}

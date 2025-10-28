@@ -1,0 +1,24 @@
+{
+  "persona": {
+    "rfc": "RFC890301ML5",
+    "razonSocial": "AUTOMOTORES SA DE CV",
+    "tipoCliente": 1,
+    "domicilio": {
+      "direccion": "BLVD LUIS DONALDO COLOSIO LT 1 MZ 5",
+      "segundaDireccion": null,
+      "codigoPostal": "77560",
+      "coloniaOPoblacion": "SUPER MANZANA 10",
+      "ciudad": "CANCUN",
+      "estado": "QR",
+      "paisDeOrigenDelDomicilio": "MX",
+      "alcaldiaOMunicipio": "BENITO JUAREZ"
+    }
+  },
+  "firmaDeAutorizacionDelCliente": "S",
+  "ambiguedad": "R",
+  "referenciaCrediticia": null,
+  "claveDeConsolidacion": null,
+  "indicadorScore": "N",
+  "codigoScore": null,
+  "indicadorVariablesCalifica": "N"
+}

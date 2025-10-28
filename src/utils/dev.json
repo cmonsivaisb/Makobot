@@ -1,0 +1,87 @@
+{
+    "consulta": {
+      "persona": {
+        "cuentaC": [
+          {
+            "claveOtorgante": "",
+            "nombreOtorgante": "",
+            "numeroCuenta": "1234567890123456"
+          }
+        ],
+        "domicilios": [
+          {
+            "ciudad": "MEXICO",
+            "codPais": "MX",
+            "coloniaPoblacion": "JARDINES DE LA MONTANA",
+            "cp": "14210",
+            "delegacionMunicipio": "TLALPAN",
+            "direccion1": "PERIFERICO SUR 4349",
+            "direccion2": "",
+            "estado": "CDMX",
+            "extension": "",
+            "fax": "",
+            "fechaResidencia": "20121995",
+            "indicadorEspecialDomicilio": "K",
+            "numeroTelefono": "5554494900",
+            "tipoDomicilio": "B"
+          }
+        ],
+        "empleos": [
+          {
+            "baseSalarial": "",
+            "cargo": "",
+            "ciudad": "",
+            "claveMonedaSalario": "",
+            "codPais": "",
+            "coloniaPoblacion": "",
+            "cp": "",
+            "delegacionMunicipio": "",
+            "direccion1": "",
+            "direccion2": "",
+            "estado": "",
+            "extension": "",
+            "fax": "",
+            "fechaContratacion": "",
+            "fechaUltimoDiaEmpleo": "",
+            "nombreEmpresa": "",
+            "numeroEmpleado": "",
+            "numeroTelefono": "",
+            "salario": ""
+          }
+        ],
+        "encabezado": {
+          "clavePais": "MX",
+          "claveUnidadMonetaria": "MX",
+          "identificadorBuro": "0000",
+          "idioma": "SP",
+          "importeContrato": "000000000",
+          "numeroReferenciaOperador": "12345678",
+          "productoRequerido": "007",
+          "tipoConsulta": "I",
+          "tipoContrato": "CC"
+        },
+        "nombre": {
+          "apellidoAdicional": "",
+          "apellidoMaterno": "APELLIDOMATERNO",
+          "apellidoPaterno": "APELLIDOPATERNO",
+          "claveImpuestosOtroPais": "",
+          "claveOtroPais": "",
+          "edadesDependientes": "",
+          "estadoCivil": "1",
+          "fechaNacimiento": "02011980",
+          "nacionalidad": "",
+          "numeroCedulaProfesional": "",
+          "numeroDependientes": "",
+          "numeroLicenciaConducir": "",
+          "numeroRegistroElectoral": "",
+          "prefijo": "",
+          "primerNombre": "PRIMERNOMBRE",
+          "residencia": "1",
+          "rfc": "DOPJ800102",
+          "segundoNombre": "SEGUNDONOMBRE",
+          "sexo": "1",
+          "sufijo": "JR"
+        }
+      }
+    }
+  }
